@@ -6,3 +6,8 @@ function sayName() {
   console.log('My name is' + name);
   
 }
+
+function newFeatures(){
+  console.log('This is a new Feat');
+  
+}
